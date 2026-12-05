@@ -22,8 +22,7 @@ h = {10, 20, 30}
 # Dictionary
 i = {"name": "Kartik", "age": 17}
 
-
-
+z=12
 
 print(a, type(a))
 print(b, type(b))
