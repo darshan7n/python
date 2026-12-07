@@ -26,11 +26,9 @@ z=12
 
 print(a, type(a))
 print(b, type(b))
-
 print(d, type(d))
 print(e, type(e))
 print(f, type(f))
 print(g, type(g))
 print(h, type(h))
 print(i, type(i))
-print(j, type(j))
